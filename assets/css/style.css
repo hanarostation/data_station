@@ -710,3 +710,14 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .app-card .card__kicker { font-variant-numeric: tabular-nums; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--signal); }
 
 .status--live { background: var(--signal); color: var(--signal-ink); }
+
+/* Tactical Slayer band (always dark, olive field palette) */
+.ts-band {
+  --paper: #0d0f0b; --surface: #171a13; --surface-2: #20251a; --ink: #eeeadb; --ink-2: #cfc9b4; --muted: #9a957f; --line: #2b3023;
+  --signal: #e2b13c; --signal-ink: #1a1405; --signal-soft: rgba(226, 177, 60, .14); --amber: #e2b13c; --amber-soft: rgba(226, 177, 60, .14);
+  background: var(--paper); color: var(--ink);
+  background-image: radial-gradient(60% 60% at 90% 10%, rgba(226,177,60,.10), transparent 70%), radial-gradient(50% 50% at 0% 100%, rgba(214,72,60,.10), transparent 70%);
+}
+.ts-band .case__info .k { color: var(--amber); }
+.ts-assets { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
+@media (max-width: 520px) { .ts-assets { grid-template-columns: 1fr; } }
