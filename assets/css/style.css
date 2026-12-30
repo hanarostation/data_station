@@ -719,5 +719,4 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
   background-image: radial-gradient(60% 60% at 90% 10%, rgba(226,177,60,.10), transparent 70%), radial-gradient(50% 50% at 0% 100%, rgba(214,72,60,.10), transparent 70%);
 }
 .ts-band .case__info .k { color: var(--amber); }
-.ts-assets { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
-@media (max-width: 520px) { .ts-assets { grid-template-columns: 1fr; } }
+.ts-assets { display: grid; grid-template-columns: 1fr; gap: 10px; }
